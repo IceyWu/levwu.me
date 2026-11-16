@@ -36,6 +36,7 @@ export default defineConfig({
     "/essays/Genie Mountain": "/essays/genie-mountain/",
     "/essays/Kailash": "/essays/kailash/",
     "/essays/La Porte étroite": "/essays/la-porte-etroite/",
+    "/essays/la-porte-étroite": "/essays/la-porte-etroite/",
     "/essays/Lhasa": "/essays/lhasa/",
     "/essays/ZhaogongMountian": "/essays/zhaogongmountian/",
     "/essays/zh-cn/buen-camino": "/essays/buen-camino/",
